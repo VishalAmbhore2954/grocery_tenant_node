@@ -21,7 +21,7 @@ const createDB = async () => {
 
     // Query (replace 'users' with your table name)
     const [result] = await sequelize.query(
-      "SELECT * FROM tenant WHERE id = 1"
+      "SELECT * FROM tenant WHERE id = 2"
     );
 
     console.log("Tenant data is:", result[0]);
